@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Josias Mont — Desenvolvimento Web</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav>
+    <div class="nav-inner">
+      <a href="#" class="nav-name">josias mont</a>
+      <ul class="nav-links">
+        <li><a href="#about">sobre</a></li>
+        <li><a href="#projects">projetos</a></li>
+        <li><a href="#skills">serviços</a></li>
+        <li><a href="#contact">contato</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <p class="hero-greeting">desenvolvedor full stack</p>
+      <h1>eu crio<br /><span class="hlt">soluções digitais</span><br />que entregam resultado</h1>
+      <p class="hero-desc">
+        Sites, sistemas web, automações e bots sob medida pro seu negócio. 
+        Código limpo, performance e design que converte.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">ver projetos <i data-lucide="arrow-right" size="16"></i></a>
+        <a href="https://github.com/alcant2026" target="_blank" class="btn btn-ghost">
+          <i data-lucide="github"></i> github
+        </a>
+      </div>
+      <div class="hero-clients">
+        <span>projetos entregues</span>
+        <div class="client-count">
+          <span class="count-num">14+</span>
+          <span class="count-label">repositórios públicos</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-text">
+          <span class="tag">sobre mim</span>
+          <h2>transformo suas ideias em código que funciona</h2>
+          <p>
+            Sou desenvolvedor full stack com experiência em JavaScript, TypeScript, Python, 
+            React, Node.js e muito mais. Já desenvolvi desde bots para Telegram até 
+            plataformas financeiras completas.
+          </p>
+          <p>
+            Meu foco é entregar soluções que realmente resolvem problemas — com performance, 
+            segurança e uma experiência de usuário impecável.
+          </p>
+          <div class="about-features">
+            <div class="feature">
+              <i data-lucide="zap" size="18"></i>
+              <span>entrega rápida</span>
+            </div>
+            <div class="feature">
+              <i data-lucide="code" size="18"></i>
+              <span>código limpo</span>
+            </div>
+            <div class="feature">
+              <i data-lucide="headphones" size="18"></i>
+              <span>suporte dedicado</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-tech">
+          <span class="tag">stack principal</span>
+          <div class="tech-grid">
+            <div class="tech-item"><i data-lucide="file-code"></i> JavaScript</div>
+            <div class="tech-item"><i data-lucide="file-code"></i> TypeScript</div>
+            <div class="tech-item"><i data-lucide="file-code"></i> Python</div>
+            <div class="tech-item"><i data-lucide="atom"></i> React</div>
+            <div class="tech-item"><i data-lucide="server"></i> Node.js</div>
+            <div class="tech-item"><i data-lucide="database"></i> SQL</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="projects">
+    <div class="container">
+      <span class="tag">portfólio</span>
+      <h2 class="section-title">projetos recentes</h2>
+      <p class="section-desc">Alguns dos trabalhos que desenvolvi</p>
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">todos</button>
+        <button class="filter-btn" data-filter="TypeScript">typescript</button>
+        <button class="filter-btn" data-filter="JavaScript">javascript</button>
+        <button class="filter-btn" data-filter="Python">python</button>
+      </div>
+      <div class="projects-grid" id="projects-grid">
+        <div class="loading">carregando...</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="skills">
+    <div class="container">
+      <span class="tag">serviços</span>
+      <h2 class="section-title">o que eu posso fazer por você</h2>
+      <p class="section-desc">Soluções completas do planejamento à entrega</p>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon"><i data-lucide="globe"></i></div>
+          <h3>Sites & Landing Pages</h3>
+          <p>Sites institucionais, portfólios e landing pages com design responsivo e otimizadas para conversão.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"><i data-lucide="layout-dashboard"></i></div>
+          <h3>Sistemas Web</h3>
+          <p>Painéis administrativos, dashboards e plataformas completas com React, TypeScript e Node.js.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"><i data-lucide="bot"></i></div>
+          <h3>Automação & Bots</h3>
+          <p>Bots para Telegram, automatização de processos e integrações entre APIs.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"><i data-lucide="refresh-cw"></i></div>
+          <h3>Manutenção & Melhorias</h3>
+          <p>Dar manutenção em sistemas existentes, corrigir bugs e implementar novas funcionalidades.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="container">
+      <div class="contact-box">
+        <div class="contact-text">
+          <span class="tag">contato</span>
+          <h2>vamos trabalhar juntos?</h2>
+          <p>Tem um projeto em mente? Me manda um email.</p>
+        </div>
+        <div class="contact-actions">
+          <a href="mailto:josiassm701@gmail.com" class="btn btn-primary">
+            <i data-lucide="mail"></i> josiassm701@gmail.com
+          </a>
+          <a href="https://github.com/alcant2026" target="_blank" class="btn btn-ghost">
+            <i data-lucide="github"></i> github
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-inner">
+      <p>&copy; 2026 josias mont</p>
+      <a href="https://github.com/alcant2026" target="_blank"><i data-lucide="github"></i></a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
