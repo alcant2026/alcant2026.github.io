@@ -19,10 +19,11 @@ async function loadProjects() {
   try {
     const r = await fetch(`https://api.github.com/users/${USER}/repos?per_page=100&sort=updated`);
     const repos = await r.json();
-    const own = repos.filter(r => !r.fork && !r.archived);
+    const keep = ['Trocaria', 'cred30', 'cred30-invest', 'CredGrup', 'CredGrup-front', 'studio', 'PostPay-Social', 'bot-trade'];
+    const own = repos.filter(r => keep.includes(r.name));
 
     const data = await Promise.all(
-      own.slice(0, 12).map(async r => {
+      own.map(async r => {
         const readme = await getReadme(r.name);
         return {
           name: r.name,
